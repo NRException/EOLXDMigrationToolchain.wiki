@@ -1,6 +1,7 @@
 ### Using the Mailbox Migration tools
 
 Assuming that you've configured the scripts correctly, you're now ready to start using the mailbox migration tools.
+This toolchain will facilitate the move of a batch of users defined within a CSV, with three steps. **If you're just migrating a mailbox from a single domain, and not cross domain, you can use the "S3-LaunchMoveRequest.ps1" script to facilitate this.**
 
 The process that I had devised within our migration strategy was as follows:
 
