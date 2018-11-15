@@ -12,4 +12,6 @@ $RemoteHostName - This is your publicly facing DNS name for your hybrid exchange
 
 $TargetDatabase - This is the migration database name, you'll need to create one within office 365 before attempting any migrations, all mailboxes that are migrated will appear here.
 
+**You'll also need to change the string for "Identity" on line 11 from "Contoso" to your destination domain!**
+
 And that's it, you're all ready to go! Please go to the "Using the Mailbox Migration tools" page if you require further guidance.
